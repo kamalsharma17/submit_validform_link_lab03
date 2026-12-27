@@ -1,30 +1,43 @@
+function validateForm() {
 
+    let a = document.getElementById("a").value.trim();
+    let b = document.getElementById("b").value.trim();
+    let c = document.getElementById("c").value;
+    let d = document.getElementById("d").value;
+    let e = document.getElementById("e").value;
+    let f = document.getElementById("f").checked;
 
+    if (a == "" || b == "" || c == "" || d == "" || e == "") {
+        alert("All fields are mandatory!");
+        return false;
+    }
 
-function validateForm(){
+    else if (a.length < 3) {
+        alert("Name must contain at least 3 characters!");
+        return false;
+    }
 
-let a = document.getElementById("a").value;
+    else if (c.length < 8) {
+        alert("Password must be at least 8 characters long!");
+        return false;
+    }
 
-let b = document.getElementById("b").value;
+    else if (e < 18) {
+        alert("Age must be 18 or above!");
+        return false;
+    }
 
-let c = document.getElementById("c").value;
+    else if (c != d) {
+        alert("Passwords must be the same!");
+        return false;
+    }
 
-let d = document.getElementById("d").value;
+    else if (!f) {
+        alert("You must agree to the terms and conditions!");
+        return false;
+    }
 
-
-
-if(a=="" || b=="" || c=="" || d=="" ){
-
-alert("All fields are mandatory !")
-
-return false;
-
-}else{
-
-true;
-
-}
-
-
-
+    else {
+        return true;
+    }
 }
