@@ -38,6 +38,12 @@ function validateForm() {
     }
 
     else {
+        localStorage.setItem("Name",a);
+        localStorage.setItem("Email",b);
+        localStorage.setItem("Password",c);
+        localStorage.setItem("Confirmed Password",d);
+        localStorage.setItem("Age",e);
+        localStorage.setItem("Checkbox",f);
         return true;
     }
 }
